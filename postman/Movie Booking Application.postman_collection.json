@@ -1,0 +1,131 @@
+{
+  "info": {
+    "_postman_id": "cd91e5c2-4728-479b-8427-ba964be3a20f",
+    "name": "Movie Booking Application",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "39699658"
+  },
+  "item": [
+    {
+      "name": "Get All Movies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/ticket/movies",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "ticket",
+            "movies"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add a new movie",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"id\": \"108\",\n    \"movieName\": \"Odessey8\",\n    \"movieDirector\": \"Christopher Nolan\",\n    \"movieRating\": 9,\n    \"movieLanguage\": \"English\",\n    \"writers\": [\n        \"Shubham\",\n        \"Ram\"\n    ],\n    \"actors\": [\n        \"Shubham\",\n        \"Ram\"\n    ],\n    \"genre\": [\n        \"Thriller\",\n        \"Romance\"\n    ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/ticket/movie",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "ticket",
+            "movie"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Movie by Id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/ticket/movie/102",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "ticket",
+            "movie",
+            "102"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete movie by Id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/ticket/movie/103",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "ticket",
+            "movie",
+            "103"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Movie",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"id\": \"104\",\n    \"movieName\": \"Odessey3 updated\",\n    \"movieDirector\": \"Christopher Nolan\",\n    \"movieRating\": 9,\n    \"movieLanguage\": \"English\",\n    \"writer\": [\n        \"Shubham\",\n        \"Ram\"\n    ],\n    \"actors\": [\n        \"Shubham\",\n        \"Ram\"\n    ],\n    \"genre\": [\n        \"Thriller\",\n        \"Romance\"\n    ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/ticket/update/104",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "ticket",
+            "update",
+            "104"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
